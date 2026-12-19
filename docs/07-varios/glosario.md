@@ -37,6 +37,11 @@ score = base + bonus si la respuesta es correcta
 score = 0 si es incorrecta
 ```
 
+El servidor valida la ventana antes de llamar a `domain.Score`. El cálculo
+usa la duración original aunque el docente cierre antes. Se redondea el
+bonus al entero más cercano, con los medios puntos hacia arriba. En una
+pregunta de 20 segundos, 20 ms restantes dan 0,5 de bonus y 1001 puntos
+en total por un acierto.
 
 ## Fórmula de avatar (ADR-0009)
 
