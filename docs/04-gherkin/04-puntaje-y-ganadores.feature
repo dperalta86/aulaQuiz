@@ -39,3 +39,12 @@ Característica: Puntaje, ranking y ganadores
     Dado que "Ana" y "Beto" tienen el mismo puntaje
     Cuando se calcula el podio
     Entonces quien sumó menos tiempo en respuestas correctas queda primero
+
+  Escenario: El cierre anticipado conserva el bonus de la ventana original
+    Dado que el servidor recibió una respuesta correcta a los 5 segundos
+    Cuando el docente cierra la pregunta a los 8 segundos
+    Entonces la respuesta vale 1375 puntos según los 20 segundos previstos
+
+  Escenario: Medio punto de bonus se redondea hacia arriba
+    Cuando el servidor recibe una respuesta correcta 20 milisegundos antes del vencimiento
+    Entonces la respuesta vale 1001 puntos
